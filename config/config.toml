@@ -1,0 +1,7 @@
+[system.boot]
+font = "/system/fonts/Lat2-Terminus16.psfu"
+
+[system.modules]
+
+[system.fonts]
+terminus = "fonts/Lat2-Terminus16.psfu"

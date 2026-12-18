@@ -1,0 +1,9 @@
+set(SHARED_SOURCES)
+
+set(SHARED_HEADERS
+    ${CMAKE_CURRENT_LIST_DIR}/include/types.hpp
+)
+
+set(SHARED_INCLUDE_DIRECTORY
+    ${CMAKE_CURRENT_LIST_DIR}/include
+)

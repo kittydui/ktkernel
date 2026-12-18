@@ -1,0 +1,9 @@
+build/
+/kernel.iso
+build/root/
+/system/
+toolchain/llvm/
+target/
+.idea/
+.vscode/
+qemu.log
